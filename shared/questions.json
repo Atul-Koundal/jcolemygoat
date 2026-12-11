@@ -1,0 +1,302 @@
+[
+  {
+    "id": "q1",
+    "category": "DISCOGRAPHY",
+    "difficulty": "WARM UP",
+    "prompt": "What is J. Cole’s 2014 studio album titled?",
+    "options": [
+      "2014 Forest Hills Drive",
+      "Friday Night Lights",
+      "Born Sinner",
+      "The Off-Season"
+    ],
+    "answer": 0,
+    "explanation": "2014 Forest Hills Drive dropped in December 2014. A modern classic.",
+    "points": 100
+  },
+  {
+    "id": "q2",
+    "category": "DISCOGRAPHY",
+    "difficulty": "WARM UP",
+    "prompt": "Which label/imprint is closely associated with J. Cole’s artist collective?",
+    "options": [
+      "Dreamville",
+      "TDE",
+      "OVO Sound",
+      "GOOD Music"
+    ],
+    "answer": 0,
+    "explanation": "Dreamville is Cole’s label and collective. Welcome to the Ville.",
+    "points": 100
+  },
+  {
+    "id": "q3",
+    "category": "CAREER",
+    "difficulty": "WARM UP",
+    "prompt": "What is J. Cole’s hometown, where he grew up?",
+    "options": [
+      "Fayetteville, North Carolina",
+      "Atlanta, Georgia",
+      "Brooklyn, New York",
+      "Chicago, Illinois"
+    ],
+    "answer": 0,
+    "explanation": "Cole grew up in Fayetteville, North Carolina.",
+    "points": 100
+  },
+  {
+    "id": "q4",
+    "category": "DISCOGRAPHY",
+    "difficulty": "MEDIUM",
+    "prompt": "Which album includes “No Role Modelz”?",
+    "options": [
+      "Born Sinner",
+      "2014 Forest Hills Drive",
+      "KOD",
+      "The Off-Season"
+    ],
+    "answer": 1,
+    "explanation": "“No Role Modelz” appears on 2014 Forest Hills Drive.",
+    "points": 150
+  },
+  {
+    "id": "q5",
+    "category": "DISCOGRAPHY",
+    "difficulty": "MEDIUM",
+    "prompt": "Which J. Cole album arrived in 2018?",
+    "options": [
+      "KOD",
+      "4 Your Eyez Only",
+      "The Off-Season",
+      "Might Delete Later"
+    ],
+    "answer": 0,
+    "explanation": "KOD was released in April 2018.",
+    "points": 150
+  },
+  {
+    "id": "q6",
+    "category": "COLLABS",
+    "difficulty": "MEDIUM",
+    "prompt": "Which artist features alongside J. Cole on “A Lot”?",
+    "options": [
+      "21 Savage",
+      "Bas",
+      "JID",
+      "Drake"
+    ],
+    "answer": 0,
+    "explanation": "“A Lot” is a 21 Savage track featuring J. Cole.",
+    "points": 150
+  },
+  {
+    "id": "q7",
+    "category": "DISCOGRAPHY",
+    "difficulty": "MEDIUM",
+    "prompt": "“Apparently” is a track from which album?",
+    "options": [
+      "Born Sinner",
+      "4 Your Eyez Only",
+      "2014 Forest Hills Drive",
+      "KOD"
+    ],
+    "answer": 2,
+    "explanation": "“Apparently” is track 3 on 2014 Forest Hills Drive.",
+    "points": 150
+  },
+  {
+    "id": "q8",
+    "category": "CAREER",
+    "difficulty": "MEDIUM",
+    "prompt": "What is the name of J. Cole’s 2021 studio album?",
+    "options": [
+      "The Off-Season",
+      "KOD",
+      "Revenge of the Dreamers III",
+      "Might Delete Later"
+    ],
+    "answer": 0,
+    "explanation": "The Off-Season was released in May 2021.",
+    "points": 150
+  },
+  {
+    "id": "q9",
+    "category": "COLLABS",
+    "difficulty": "DEEP CUT",
+    "prompt": "Which Dreamville artist released the album The Never Story?",
+    "options": [
+      "Bas",
+      "JID",
+      "Cozz",
+      "Lute"
+    ],
+    "answer": 1,
+    "explanation": "JID released The Never Story in 2017.",
+    "points": 200
+  },
+  {
+    "id": "q10",
+    "category": "DISCOGRAPHY",
+    "difficulty": "DEEP CUT",
+    "prompt": "Which mixtape includes “Lights Please”?",
+    "options": [
+      "The Warm Up",
+      "Friday Night Lights",
+      "Truly Yours",
+      "Might Delete Later"
+    ],
+    "answer": 0,
+    "explanation": "“Lights Please” appears on The Warm Up (2009).",
+    "points": 200
+  },
+  {
+    "id": "q11",
+    "category": "DISCOGRAPHY",
+    "difficulty": "DEEP CUT",
+    "prompt": "What is the title of Cole’s 2016 album?",
+    "options": [
+      "Born Sinner",
+      "4 Your Eyez Only",
+      "KOD",
+      "The Off-Season"
+    ],
+    "answer": 1,
+    "explanation": "4 Your Eyez Only was released in December 2016.",
+    "points": 200
+  },
+  {
+    "id": "q12",
+    "category": "CAREER",
+    "difficulty": "DEEP CUT",
+    "prompt": "What is the name of J. Cole’s 2019 compilation project with Dreamville?",
+    "options": [
+      "Revenge of the Dreamers III",
+      "Revenge of the Dreamers II",
+      "D-Day",
+      "Dreamville Sessions"
+    ],
+    "answer": 0,
+    "explanation": "Revenge of the Dreamers III arrived in July 2019.",
+    "points": 200
+  },
+  {
+    "id": "q13",
+    "category": "DISCOGRAPHY",
+    "difficulty": "MEDIUM",
+    "prompt": "Which album features “Middle Child”?",
+    "options": [
+      "KOD",
+      "The Off-Season",
+      "Single (standalone release)",
+      "Born Sinner"
+    ],
+    "answer": 2,
+    "explanation": "“Middle Child” was released as a standalone single in 2019.",
+    "points": 150
+  },
+  {
+    "id": "q14",
+    "category": "COLLABS",
+    "difficulty": "DEEP CUT",
+    "prompt": "Which artist collaborated with Cole on “The London” alongside Travis Scott?",
+    "options": [
+      "Young Thug",
+      "Lil Baby",
+      "21 Savage",
+      "Offset"
+    ],
+    "answer": 0,
+    "explanation": "“The London” is by Young Thug featuring J. Cole and Travis Scott.",
+    "points": 200
+  },
+  {
+    "id": "q15",
+    "category": "CAREER",
+    "difficulty": "WARM UP",
+    "prompt": "What nationality is J. Cole?",
+    "options": [
+      "American",
+      "German",
+      "Canadian",
+      "British"
+    ],
+    "answer": 0,
+    "explanation": "Jermaine Lamarr Cole is American; he was born in Germany while his father was stationed there.",
+    "points": 100
+  },
+  {
+    "id": "q16",
+    "category": "DISCOGRAPHY",
+    "difficulty": "DEEP CUT",
+    "prompt": "Which project is associated with the song “Love Yourz”?",
+    "options": [
+      "Born Sinner",
+      "2014 Forest Hills Drive",
+      "4 Your Eyez Only",
+      "The Off-Season"
+    ],
+    "answer": 1,
+    "explanation": "“Love Yourz” closes 2014 Forest Hills Drive.",
+    "points": 200
+  },
+  {
+    "id": "q17",
+    "category": "CAREER",
+    "difficulty": "MEDIUM",
+    "prompt": "What is J. Cole’s first name?",
+    "options": [
+      "Jermaine",
+      "Jordan",
+      "Jamal",
+      "James"
+    ],
+    "answer": 0,
+    "explanation": "His full name is Jermaine Lamarr Cole.",
+    "points": 150
+  },
+  {
+    "id": "q18",
+    "category": "DISCOGRAPHY",
+    "difficulty": "DEEP CUT",
+    "prompt": "Which album includes the track “Neighbors”?",
+    "options": [
+      "KOD",
+      "4 Your Eyez Only",
+      "Born Sinner",
+      "The Off-Season"
+    ],
+    "answer": 1,
+    "explanation": "“Neighbors” appears on 4 Your Eyez Only.",
+    "points": 200
+  },
+  {
+    "id": "q19",
+    "category": "COLLABS",
+    "difficulty": "MEDIUM",
+    "prompt": "Which rapper features on “Pretty Little Fears” by 6LACK?",
+    "options": [
+      "J. Cole",
+      "JID",
+      "Bas",
+      "Drake"
+    ],
+    "answer": 0,
+    "explanation": "J. Cole features on 6LACK’s “Pretty Little Fears”.",
+    "points": 150
+  },
+  {
+    "id": "q20",
+    "category": "DISCOGRAPHY",
+    "difficulty": "DEEP CUT",
+    "prompt": "Which project is “She Knows” from?",
+    "options": [
+      "Born Sinner",
+      "KOD",
+      "2014 Forest Hills Drive",
+      "The Off-Season"
+    ],
+    "answer": 0,
+    "explanation": "“She Knows” is from Born Sinner (2013).",
+    "points": 200
+  }
+]
