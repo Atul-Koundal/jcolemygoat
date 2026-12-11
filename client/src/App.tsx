@@ -26,6 +26,7 @@ function Vinyl({className=''}:{className?:string}){
 export default function App(){
  const [screen,setScreen]=useState<'home'|'setup'|'game'|'result'|'room'>('home');
  const [mode,setMode]=useState<Mode>('solo');
+ const [picked,setPicked]=useState(false);
  const [names,setNames]=useState('You');
  const [players,setPlayers]=useState<Player[]>([]);
  const [round,setRound]=useState<Question[]>([]);
@@ -106,7 +107,7 @@ export default function App(){
  const submitOnline=(i:number)=>{if(onlineAnswered)return;setSelected(i);setOnlineAnswered(true);socket?.emit('game:answer',{questionId:current.id,answer:i})};
  const progress=round.length?((qIndex+1)/round.length)*100:0;
 
- const goSetup=(m:Mode)=>{setMode(m);setScreen('setup')};
+ const goSetup=(m:Mode)=>{setMode(m);setPicked(true);setScreen('setup')};
  const marqueeGroup=(hidden:boolean)=><div className="marquee-group" aria-hidden={hidden||undefined}>{[0,1].flatMap(rep=>navItems.map(n=><span className="marquee-item" key={`${rep}-${n.label}`}><button tabIndex={hidden?-1:0} onClick={()=>goSetup(n.mode)}>{n.label}</button><Vinyl className="marquee-vinyl"/></span>))}</div>;
  return <div className="app-shell">
   <nav className="marquee" aria-label="Game modes"><div className="marquee-track">{marqueeGroup(false)}{marqueeGroup(true)}</div></nav>
@@ -118,7 +119,7 @@ export default function App(){
       <h1>How well do you know J. Cole?</h1>
       <p className="hero-quote">Every verse. Every feature. Every era.</p>
       <p className="hero-sub">Ten questions. Play solo, duel a friend, or bring the whole group chat. This is where casual listeners get found out.</p>
-      <div className="hero-buttons"><button className="btn-primary" onClick={()=>setScreen('setup')}>Start the test <ArrowRight size={18}/></button><button className="btn-ghost" onClick={()=>goSetup('duel')}><Swords size={17}/> Test a friend</button></div>
+      <div className="hero-buttons"><button className="btn-primary" onClick={()=>{setPicked(false);setScreen('setup')}}>Start the test <ArrowRight size={18}/></button><button className="btn-ghost" onClick={()=>goSetup('duel')}><Swords size={17}/> Test a friend</button></div>
       <p className="hero-foot">Fan-made, from Fayetteville to the world.</p>
     </div>
     <div className="hero-art"><div className="record"><Vinyl className="record-disc"/></div></div>
@@ -126,13 +127,18 @@ export default function App(){
   {screen==='setup'&&<motion.section key="setup" className="page setup-page" initial={{opacity:0,x:20}} animate={{opacity:1,x:0}} exit={{opacity:0}}>
     <button className="back-link" onClick={()=>setScreen('home')}><ArrowLeft size={16}/> Back to home</button><h2 className="section-title">Pick your mode</h2>
     <div className="mode-grid">
-      <button className={`mode-card ${mode==='solo'?'active':''}`} onClick={()=>setMode('solo')}><div className="mode-icon"><Headphones/></div><h3>Solo</h3><p>Just you, Cole, and the uncomfortable truth about your listening habits.</p><span className="mode-tag">1 player</span></button>
-      <button className={`mode-card ${mode==='duel'?'active':''}`} onClick={()=>setMode('duel')}><div className="mode-icon"><Swords/></div><h3>Duel</h3><p>Two fans enter. One gets the aux. Friendship is a side quest.</p><span className="mode-tag">1 vs 1</span></button>
-      <button className={`mode-card ${mode==='party'?'active':''}`} onClick={()=>setMode('party')}><div className="mode-icon"><PartyPopper/></div><h3>Party</h3><p>Bring the whole group chat. Expose the fake fans in HD.</p><span className="mode-tag">Up to 12 players</span></button>
+      <button className={`mode-card ${picked&&mode==='solo'?'active':''}`} onClick={()=>{setMode('solo');setPicked(true)}}><div className="mode-icon"><Headphones/></div><h3>Solo</h3><p>Just you, Cole, and the uncomfortable truth about your listening habits.</p><span className="mode-tag">1 player</span></button>
+      <button className={`mode-card ${picked&&mode==='duel'?'active':''}`} onClick={()=>{setMode('duel');setPicked(true)}}><div className="mode-icon"><Swords/></div><h3>Duel</h3><p>Two fans enter. One gets the aux. Friendship is a side quest.</p><span className="mode-tag">1 vs 1</span></button>
+      <button className={`mode-card ${picked&&mode==='party'?'active':''}`} onClick={()=>{setMode('party');setPicked(true)}}><div className="mode-icon"><PartyPopper/></div><h3>Party</h3><p>Bring the whole group chat. Expose the fake fans in HD.</p><span className="mode-tag">Up to 12 players</span></button>
     </div>
+    {!picked&&<p className="setup-hint">Choose a mode to continue.</p>}
+    {picked&&<motion.div key={mode} initial={{opacity:0,y:10}} animate={{opacity:1,y:0}}>
     <div className="setup-panel"><div className="field-wrap"><label htmlFor="names">{mode==='solo'?'Your player name':'Player names'}</label><input id="names" value={names} onChange={e=>setNames(e.target.value)} placeholder={mode==='solo'?'Cole enthusiast':'You, Friend 1, Friend 2'} /></div><div className="setup-note">{mode==='solo'?'One player. Ten questions. Zero excuses.':mode==='duel'?'Enter two names separated by commas. Take turns answering.':'Enter names separated by commas. Up to 12 players, one shared screen.'}</div><button className="btn-primary" onClick={()=>start(mode)}>Let's run it <ArrowRight size={18}/></button></div>
+    {mode==='party'&&<>
     <div className="online-panel"><div><span className="online-kicker"><Radio size={15}/> Different devices</span><h3>Not in the same room?</h3><p>Create a room code and invite your people to join remotely.</p></div><button className="btn-outline" onClick={createRoom}>Create online room <Plus size={16}/></button></div>
     <div className="online-panel join-panel"><div><h3>Got a room code?</h3><p>Jump into somebody else's arena.</p></div><div className="join-controls"><input aria-label="Room code" value={roomInput} onChange={e=>setRoomInput(e.target.value.toUpperCase())} placeholder="Room code" maxLength={5}/><button className="btn-outline" onClick={joinRoom}>Join <ChevronRight size={16}/></button></div></div>
+    </>}
+    </motion.div>}
   </motion.section>}
   {screen==='room'&&<motion.section key="room" className="page room-page" initial={{opacity:0}} animate={{opacity:1}}><h2 className="section-title">The green room</h2><div className="room-code-card"><span>Share this room code</span><strong>{roomCode}</strong><button className="btn-outline" onClick={()=>{navigator.clipboard?.writeText(roomCode);setToast('Room code copied. Go recruit.')}}><Share2 size={15}/> Copy code</button></div><div className="lobby-list"><h3>In the room <span>{players.length} {players.length===1?'player':'players'}</span></h3>{players.map((p,i)=><div className="lobby-player" key={p.name}><span className="avatar">{p.name.slice(0,1).toUpperCase()}</span>{p.name}{i===0&&<span className="host-label">Host</span>}<span className="ready-label">Connected</span></div>)}</div>{host?<button className="btn-primary" onClick={startOnline}>Start the game <Play size={17}/></button>:<div className="waiting">Waiting for the host to press play. Hydrate. Stretch. Prepare.</div>}</motion.section>}
   {screen==='game'&&current&&<motion.section key={`game-${qIndex}-${turn}`} className="page game-page" initial={{opacity:0,y:16}} animate={{opacity:1,y:0}} exit={{opacity:0,y:-12}}>

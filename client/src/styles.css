@@ -231,3 +231,5 @@ input:focus-visible{outline-color:var(--red);box-shadow:none}
   .hero-buttons .btn-primary,.hero-buttons .btn-ghost{width:100%}
   .marquee-item button{font-size:19px}
 }
+
+.setup-hint{font-weight:600;font-size:18px;margin:0}
