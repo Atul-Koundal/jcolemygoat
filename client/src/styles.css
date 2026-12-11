@@ -233,3 +233,5 @@ input:focus-visible{outline-color:var(--red);box-shadow:none}
 }
 
 .setup-hint{font-weight:600;font-size:18px;margin:0}
+
+.invite-link{font:600 15px var(--body);word-break:break-all;color:var(--ink);background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:10px 12px;max-width:100%}
