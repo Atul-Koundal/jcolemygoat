@@ -1,302 +1,1382 @@
 [
-  {
-    "id": "q1",
-    "category": "DISCOGRAPHY",
-    "difficulty": "WARM UP",
-    "prompt": "What is J. Cole’s 2014 studio album titled?",
-    "options": [
-      "2014 Forest Hills Drive",
-      "Friday Night Lights",
-      "Born Sinner",
-      "The Off-Season"
-    ],
-    "answer": 0,
-    "explanation": "2014 Forest Hills Drive dropped in December 2014. A modern classic.",
-    "points": 100
-  },
-  {
-    "id": "q2",
-    "category": "DISCOGRAPHY",
-    "difficulty": "WARM UP",
-    "prompt": "Which label/imprint is closely associated with J. Cole’s artist collective?",
-    "options": [
-      "Dreamville",
-      "TDE",
-      "OVO Sound",
-      "GOOD Music"
-    ],
-    "answer": 0,
-    "explanation": "Dreamville is Cole’s label and collective. Welcome to the Ville.",
-    "points": 100
-  },
-  {
-    "id": "q3",
-    "category": "CAREER",
-    "difficulty": "WARM UP",
-    "prompt": "What is J. Cole’s hometown, where he grew up?",
-    "options": [
-      "Fayetteville, North Carolina",
-      "Atlanta, Georgia",
-      "Brooklyn, New York",
-      "Chicago, Illinois"
-    ],
-    "answer": 0,
-    "explanation": "Cole grew up in Fayetteville, North Carolina.",
-    "points": 100
-  },
-  {
-    "id": "q4",
-    "category": "DISCOGRAPHY",
-    "difficulty": "MEDIUM",
-    "prompt": "Which album includes “No Role Modelz”?",
-    "options": [
-      "Born Sinner",
-      "2014 Forest Hills Drive",
-      "KOD",
-      "The Off-Season"
-    ],
-    "answer": 1,
-    "explanation": "“No Role Modelz” appears on 2014 Forest Hills Drive.",
-    "points": 150
-  },
-  {
-    "id": "q5",
-    "category": "DISCOGRAPHY",
-    "difficulty": "MEDIUM",
-    "prompt": "Which J. Cole album arrived in 2018?",
-    "options": [
-      "KOD",
-      "4 Your Eyez Only",
-      "The Off-Season",
-      "Might Delete Later"
-    ],
-    "answer": 0,
-    "explanation": "KOD was released in April 2018.",
-    "points": 150
-  },
-  {
-    "id": "q6",
-    "category": "COLLABS",
-    "difficulty": "MEDIUM",
-    "prompt": "Which artist features alongside J. Cole on “A Lot”?",
-    "options": [
-      "21 Savage",
-      "Bas",
-      "JID",
-      "Drake"
-    ],
-    "answer": 0,
-    "explanation": "“A Lot” is a 21 Savage track featuring J. Cole.",
-    "points": 150
-  },
-  {
-    "id": "q7",
-    "category": "DISCOGRAPHY",
-    "difficulty": "MEDIUM",
-    "prompt": "“Apparently” is a track from which album?",
-    "options": [
-      "Born Sinner",
-      "4 Your Eyez Only",
-      "2014 Forest Hills Drive",
-      "KOD"
-    ],
-    "answer": 2,
-    "explanation": "“Apparently” is track 3 on 2014 Forest Hills Drive.",
-    "points": 150
-  },
-  {
-    "id": "q8",
-    "category": "CAREER",
-    "difficulty": "MEDIUM",
-    "prompt": "What is the name of J. Cole’s 2021 studio album?",
-    "options": [
-      "The Off-Season",
-      "KOD",
-      "Revenge of the Dreamers III",
-      "Might Delete Later"
-    ],
-    "answer": 0,
-    "explanation": "The Off-Season was released in May 2021.",
-    "points": 150
-  },
-  {
-    "id": "q9",
-    "category": "COLLABS",
-    "difficulty": "DEEP CUT",
-    "prompt": "Which Dreamville artist released the album The Never Story?",
-    "options": [
-      "Bas",
-      "JID",
-      "Cozz",
-      "Lute"
-    ],
-    "answer": 1,
-    "explanation": "JID released The Never Story in 2017.",
-    "points": 200
-  },
-  {
-    "id": "q10",
-    "category": "DISCOGRAPHY",
-    "difficulty": "DEEP CUT",
-    "prompt": "Which mixtape includes “Lights Please”?",
-    "options": [
-      "The Warm Up",
-      "Friday Night Lights",
-      "Truly Yours",
-      "Might Delete Later"
-    ],
-    "answer": 0,
-    "explanation": "“Lights Please” appears on The Warm Up (2009).",
-    "points": 200
-  },
-  {
-    "id": "q11",
-    "category": "DISCOGRAPHY",
-    "difficulty": "DEEP CUT",
-    "prompt": "What is the title of Cole’s 2016 album?",
-    "options": [
-      "Born Sinner",
-      "4 Your Eyez Only",
-      "KOD",
-      "The Off-Season"
-    ],
-    "answer": 1,
-    "explanation": "4 Your Eyez Only was released in December 2016.",
-    "points": 200
-  },
-  {
-    "id": "q12",
-    "category": "CAREER",
-    "difficulty": "DEEP CUT",
-    "prompt": "What is the name of J. Cole’s 2019 compilation project with Dreamville?",
-    "options": [
-      "Revenge of the Dreamers III",
-      "Revenge of the Dreamers II",
-      "D-Day",
-      "Dreamville Sessions"
-    ],
-    "answer": 0,
-    "explanation": "Revenge of the Dreamers III arrived in July 2019.",
-    "points": 200
-  },
-  {
-    "id": "q13",
-    "category": "DISCOGRAPHY",
-    "difficulty": "MEDIUM",
-    "prompt": "Which album features “Middle Child”?",
-    "options": [
-      "KOD",
-      "The Off-Season",
-      "Single (standalone release)",
-      "Born Sinner"
-    ],
-    "answer": 2,
-    "explanation": "“Middle Child” was released as a standalone single in 2019.",
-    "points": 150
-  },
-  {
-    "id": "q14",
-    "category": "COLLABS",
-    "difficulty": "DEEP CUT",
-    "prompt": "Which artist collaborated with Cole on “The London” alongside Travis Scott?",
-    "options": [
-      "Young Thug",
-      "Lil Baby",
-      "21 Savage",
-      "Offset"
-    ],
-    "answer": 0,
-    "explanation": "“The London” is by Young Thug featuring J. Cole and Travis Scott.",
-    "points": 200
-  },
-  {
-    "id": "q15",
-    "category": "CAREER",
-    "difficulty": "WARM UP",
-    "prompt": "What nationality is J. Cole?",
-    "options": [
-      "American",
-      "German",
-      "Canadian",
-      "British"
-    ],
-    "answer": 0,
-    "explanation": "Jermaine Lamarr Cole is American; he was born in Germany while his father was stationed there.",
-    "points": 100
-  },
-  {
-    "id": "q16",
-    "category": "DISCOGRAPHY",
-    "difficulty": "DEEP CUT",
-    "prompt": "Which project is associated with the song “Love Yourz”?",
-    "options": [
-      "Born Sinner",
-      "2014 Forest Hills Drive",
-      "4 Your Eyez Only",
-      "The Off-Season"
-    ],
-    "answer": 1,
-    "explanation": "“Love Yourz” closes 2014 Forest Hills Drive.",
-    "points": 200
-  },
-  {
-    "id": "q17",
-    "category": "CAREER",
-    "difficulty": "MEDIUM",
-    "prompt": "What is J. Cole’s first name?",
-    "options": [
-      "Jermaine",
-      "Jordan",
-      "Jamal",
-      "James"
-    ],
-    "answer": 0,
-    "explanation": "His full name is Jermaine Lamarr Cole.",
-    "points": 150
-  },
-  {
-    "id": "q18",
-    "category": "DISCOGRAPHY",
-    "difficulty": "DEEP CUT",
-    "prompt": "Which album includes the track “Neighbors”?",
-    "options": [
-      "KOD",
-      "4 Your Eyez Only",
-      "Born Sinner",
-      "The Off-Season"
-    ],
-    "answer": 1,
-    "explanation": "“Neighbors” appears on 4 Your Eyez Only.",
-    "points": 200
-  },
-  {
-    "id": "q19",
-    "category": "COLLABS",
-    "difficulty": "MEDIUM",
-    "prompt": "Which rapper features on “Pretty Little Fears” by 6LACK?",
-    "options": [
-      "J. Cole",
-      "JID",
-      "Bas",
-      "Drake"
-    ],
-    "answer": 0,
-    "explanation": "J. Cole features on 6LACK’s “Pretty Little Fears”.",
-    "points": 150
-  },
-  {
-    "id": "q20",
-    "category": "DISCOGRAPHY",
-    "difficulty": "DEEP CUT",
-    "prompt": "Which project is “She Knows” from?",
-    "options": [
-      "Born Sinner",
-      "KOD",
-      "2014 Forest Hills Drive",
-      "The Off-Season"
-    ],
-    "answer": 0,
-    "explanation": "“She Knows” is from Born Sinner (2013).",
-    "points": 200
-  }
+ {
+  "id": "q1",
+  "category": "DISCOGRAPHY",
+  "difficulty": "WARM UP",
+  "prompt": "Which album was J. Cole’s debut studio album?",
+  "options": [
+   "Cole World: The Sideline Story",
+   "Friday Night Lights",
+   "Born Sinner",
+   "2014 Forest Hills Drive"
+  ],
+  "answer": 0,
+  "explanation": "It landed on September 27, 2011 and went straight to No. 1 on the Billboard 200.",
+  "points": 100
+ },
+ {
+  "id": "q2",
+  "category": "DISCOGRAPHY",
+  "difficulty": "MEDIUM",
+  "prompt": "As of 2026, how many studio albums has J. Cole released?",
+  "options": [
+   "Seven",
+   "Five",
+   "Eight",
+   "Six"
+  ],
+  "answer": 0,
+  "explanation": "Cole World, Born Sinner, 2014 Forest Hills Drive, 4 Your Eyez Only, KOD, The Off-Season and The Fall-Off.",
+  "points": 150
+ },
+ {
+  "id": "q3",
+  "category": "THE FALL-OFF",
+  "difficulty": "MEDIUM",
+  "prompt": "Which album, released on February 6, 2026, was marketed as J. Cole’s final studio album?",
+  "options": [
+   "Might Delete Later",
+   "The Fall-Off",
+   "The Off-Season",
+   "Birthday Blizzard ’26"
+  ],
+  "answer": 1,
+  "explanation": "It debuted at No. 1 on the Billboard 200, his seventh chart-topper.",
+  "points": 150
+ },
+ {
+  "id": "q4",
+  "category": "DISCOGRAPHY",
+  "difficulty": "MEDIUM",
+  "prompt": "What is the title 2014 Forest Hills Drive named after?",
+  "options": [
+   "The street of his first New York apartment",
+   "The address of Dreamville’s first office",
+   "The year he signed with Roc Nation",
+   "The address of Cole’s childhood home"
+  ],
+  "answer": 3,
+  "explanation": "The house is in Fayetteville, and Cole bought it back in 2014.",
+  "points": 150
+ },
+ {
+  "id": "q5",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "2014 Forest Hills Drive became the first rap album in 25 years to go platinum with what unusual feature?",
+  "options": [
+   "A live band on every track",
+   "No explicit lyrics",
+   "Only one producer",
+   "No guest appearances"
+  ],
+  "answer": 3,
+  "explanation": "It was a rare platinum rap album with zero guest verses.",
+  "points": 200
+ },
+ {
+  "id": "q6",
+  "category": "DISCOGRAPHY",
+  "difficulty": "MEDIUM",
+  "prompt": "On which date was 4 Your Eyez Only released?",
+  "options": [
+   "December 9, 2016",
+   "May 14, 2021",
+   "April 20, 2018",
+   "December 9, 2014"
+  ],
+  "answer": 0,
+  "explanation": "It arrived exactly two years after 2014 Forest Hills Drive.",
+  "points": 150
+ },
+ {
+  "id": "q7",
+  "category": "DISCOGRAPHY",
+  "difficulty": "MEDIUM",
+  "prompt": "Which of these is NOT one of the three meanings Cole gave for KOD?",
+  "options": [
+   "Kill Our Demons",
+   "King Overdosed",
+   "Kids on Drugs",
+   "Keep On Dreaming"
+  ],
+  "answer": 3,
+  "explanation": "Cole confirmed three meanings: Kids on Drugs, King Overdosed and Kill Our Demons.",
+  "points": 150
+ },
+ {
+  "id": "q8",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "The only features on KOD are credited to which alter ego?",
+  "options": [
+   "Simba",
+   "Kill Edward",
+   "Hollywood Cole",
+   "Dreamer"
+  ],
+  "answer": 1,
+  "explanation": "Kill Edward is credited on “The Cut Off” and “Friends.”",
+  "points": 200
+ },
+ {
+  "id": "q9",
+  "category": "CHARTS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which trio made Cole the first act to debut three songs in the Hot 100 top 10 at once?",
+  "options": [
+   "“Photograph,” “Motiv8” and “1985”",
+   "“Brackets,” “Window Pain” and “Friends”",
+   "“Intro,” “The Cut Off” and “Once an Addict”",
+   "“ATM,” “Kevin’s Heart” and “KOD”"
+  ],
+  "answer": 3,
+  "explanation": "They landed at Nos. 6, 8 and 10 after KOD dropped in 2018.",
+  "points": 200
+ },
+ {
+  "id": "q10",
+  "category": "DISCOGRAPHY",
+  "difficulty": "MEDIUM",
+  "prompt": "Which album features “My Life,” the song that peaked at No. 2 on the Hot 100?",
+  "options": [
+   "4 Your Eyez Only",
+   "KOD",
+   "Might Delete Later",
+   "The Off-Season"
+  ],
+  "answer": 3,
+  "explanation": "“My Life” is Cole’s collaboration with 21 Savage and Morray.",
+  "points": 150
+ },
+ {
+  "id": "q11",
+  "category": "SONGS",
+  "difficulty": "DEEP CUT",
+  "prompt": "What was the lead single Cole released a week before his May 2021 album?",
+  "options": [
+   "“Pride Is the Devil”",
+   "“95 South”",
+   "“Amari”",
+   "“Interlude”"
+  ],
+  "answer": 3,
+  "explanation": "“Interlude” came out on May 7, 2021, a week ahead of the May 14 album.",
+  "points": 200
+ },
+ {
+  "id": "q12",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which rapper features on “Pride Is the Devil”?",
+  "options": [
+   "6LACK",
+   "Lil Baby",
+   "21 Savage",
+   "Morray"
+  ],
+  "answer": 1,
+  "explanation": "The Off-Season track reached No. 7 on the Hot 100.",
+  "points": 150
+ },
+ {
+  "id": "q13",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which producer co-executive-produced Cole’s sixth studio album?",
+  "options": [
+   "Boi-1da",
+   "Mike Will Made It",
+   "T-Minus",
+   "Metro Boomin"
+  ],
+  "answer": 2,
+  "explanation": "T-Minus co-executive-produced the 2021 album.",
+  "points": 200
+ },
+ {
+  "id": "q14",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which project did Cole release in April 2024 after teasing it with YouTube vlogs?",
+  "options": [
+   "The Fall-Off",
+   "Might Delete Later",
+   "D-Day: A Gangsta Grillz Mixtape",
+   "Lewis Street"
+  ],
+  "answer": 1,
+  "explanation": "It arrived April 5, 2024 and peaked at No. 2 on the Billboard 200.",
+  "points": 200
+ },
+ {
+  "id": "q15",
+  "category": "DISCOGRAPHY",
+  "difficulty": "WARM UP",
+  "prompt": "Which was J. Cole’s debut mixtape?",
+  "options": [
+   "The Warm Up",
+   "Friday Night Lights",
+   "Might Delete Later",
+   "The Come Up"
+  ],
+  "answer": 3,
+  "explanation": "The Come Up came out May 4, 2007, before the Roc Nation deal.",
+  "points": 100
+ },
+ {
+  "id": "q16",
+  "category": "DISCOGRAPHY",
+  "difficulty": "WARM UP",
+  "prompt": "Which mixtape is “Lights Please” from?",
+  "options": [
+   "Friday Night Lights",
+   "The Warm Up",
+   "The Come Up",
+   "Might Delete Later"
+  ],
+  "answer": 1,
+  "explanation": "It was the first single from The Warm Up and Cole’s first entry on a national chart.",
+  "points": 100
+ },
+ {
+  "id": "q17",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "“The Climb Back” and “Lion King on Ice” first appeared on which 2020 EP?",
+  "options": [
+   "Truly Yours 2",
+   "Truly Yours",
+   "Lewis Street",
+   "Birthday Blizzard ’26"
+  ],
+  "answer": 2,
+  "explanation": "Lewis Street dropped in July 2020, and “The Climb Back” later joined The Off-Season.",
+  "points": 200
+ },
+ {
+  "id": "q18",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which EP featured guest appearances from Bas, Young Jeezy and 2 Chainz?",
+  "options": [
+   "Truly Yours",
+   "Truly Yours 2",
+   "Lewis Street",
+   "Birthday Blizzard ’26"
+  ],
+  "answer": 1,
+  "explanation": "Truly Yours 2 arrived on April 30, 2013.",
+  "points": 200
+ },
+ {
+  "id": "q19",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole’s live album Forest Hills Drive: Live was released on what special day?",
+  "options": [
+   "Christmas Day 2015",
+   "Dreamville’s anniversary",
+   "The day the album went platinum",
+   "His 31st birthday"
+  ],
+  "answer": 3,
+  "explanation": "It dropped January 28, 2016 and was recorded at his Fayetteville shows.",
+  "points": 200
+ },
+ {
+  "id": "q20",
+  "category": "DISCOGRAPHY",
+  "difficulty": "MEDIUM",
+  "prompt": "Which network aired the concert film Forest Hills Drive: Homecoming?",
+  "options": [
+   "Showtime",
+   "HBO",
+   "Netflix",
+   "MTV"
+  ],
+  "answer": 1,
+  "explanation": "It was filmed at the final tour show in Fayetteville and aired January 9, 2016.",
+  "points": 150
+ },
+ {
+  "id": "q21",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole’s 2016 documentary Eyez first premiered on which platform?",
+  "options": [
+   "Apple Music",
+   "Netflix",
+   "YouTube",
+   "Tidal"
+  ],
+  "answer": 3,
+  "explanation": "The 40-minute film came out on December 2, 2016, a week before 4 Your Eyez Only.",
+  "points": 200
+ },
+ {
+  "id": "q22",
+  "category": "CHARTS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which 4 Your Eyez Only song debuted at No. 7 on the Hot 100 before it was even a single?",
+  "options": [
+   "“Deja Vu”",
+   "“For Whom the Bell Tolls”",
+   "“Neighbors”",
+   "“Immortal”"
+  ],
+  "answer": 0,
+  "explanation": "At the time it was Cole’s highest-charting song.",
+  "points": 150
+ },
+ {
+  "id": "q23",
+  "category": "SONGS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which of these was a standalone 2017 single, not on 4 Your Eyez Only?",
+  "options": [
+   "“Immortal”",
+   "“Change”",
+   "“High for Hours”",
+   "“Neighbors”"
+  ],
+  "answer": 2,
+  "explanation": "“High for Hours” was produced by Elite and Cam O’Bi.",
+  "points": 200
+ },
+ {
+  "id": "q24",
+  "category": "CHARTS",
+  "difficulty": "DEEP CUT",
+  "prompt": "How many of 4 Your Eyez Only’s ten songs debuted in the Hot 100 top 40?",
+  "options": [
+   "Only five",
+   "Only three",
+   "All ten",
+   "Only seven"
+  ],
+  "answer": 2,
+  "explanation": "The album had no singles at launch, yet every track charted high.",
+  "points": 200
+ },
+ {
+  "id": "q25",
+  "category": "SONGS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which album includes “Motiv8”?",
+  "options": [
+   "4 Your Eyez Only",
+   "KOD",
+   "The Off-Season",
+   "Born Sinner"
+  ],
+  "answer": 1,
+  "explanation": "“Motiv8” is a KOD track that went platinum.",
+  "points": 150
+ },
+ {
+  "id": "q26",
+  "category": "SONGS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which album includes “Applying Pressure”?",
+  "options": [
+   "The Off-Season",
+   "Might Delete Later",
+   "4 Your Eyez Only",
+   "KOD"
+  ],
+  "answer": 0,
+  "explanation": "It also gave its name to the 2021 documentary Applying Pressure.",
+  "points": 150
+ },
+ {
+  "id": "q27",
+  "category": "SONGS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which album includes “Neighbors”?",
+  "options": [
+   "KOD",
+   "Born Sinner",
+   "4 Your Eyez Only",
+   "2014 Forest Hills Drive"
+  ],
+  "answer": 2,
+  "explanation": "“Neighbors” peaked at No. 13 and has gone 4× platinum.",
+  "points": 150
+ },
+ {
+  "id": "q28",
+  "category": "SONGS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which 2014 Forest Hills Drive song earned a 14× platinum RIAA certification?",
+  "options": [
+   "“Wet Dreamz”",
+   "“Apparently”",
+   "“No Role Modelz”",
+   "“Love Yourz”"
+  ],
+  "answer": 2,
+  "explanation": "“Wet Dreamz” sits at 9× platinum, also a huge number.",
+  "points": 200
+ },
+ {
+  "id": "q29",
+  "category": "SONGS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which of these songs is NOT on 2014 Forest Hills Drive?",
+  "options": [
+   "“Power Trip”",
+   "“Wet Dreamz”",
+   "“Love Yourz”",
+   "“Fire Squad”"
+  ],
+  "answer": 0,
+  "explanation": "“Power Trip” with Miguel comes from Born Sinner (2013).",
+  "points": 150
+ },
+ {
+  "id": "q30",
+  "category": "SONGS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which album includes “Villuminati”?",
+  "options": [
+   "Cole World: The Sideline Story",
+   "Born Sinner",
+   "KOD",
+   "The Off-Season"
+  ],
+  "answer": 1,
+  "explanation": "It’s a Born Sinner album cut.",
+  "points": 200
+ },
+ {
+  "id": "q31",
+  "category": "SONGS",
+  "difficulty": "MEDIUM",
+  "prompt": "“Work Out” was built around a sample of which Kanye West song?",
+  "options": [
+   "“Jesus Walks”",
+   "“Through the Wire”",
+   "“The New Workout Plan”",
+   "“Gold Digger”"
+  ],
+  "answer": 2,
+  "explanation": "It also interpolates Paula Abdul’s “Straight Up.”",
+  "points": 150
+ },
+ {
+  "id": "q32",
+  "category": "SONGS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole released “Work Out” on June 15, 2011 to mark the second anniversary of which mixtape?",
+  "options": [
+   "Friday Night Lights",
+   "The Come Up",
+   "The Warm Up",
+   "Truly Yours"
+  ],
+  "answer": 2,
+  "explanation": "The Warm Up had come out on June 15, 2009.",
+  "points": 200
+ },
+ {
+  "id": "q33",
+  "category": "SONGS",
+  "difficulty": "DEEP CUT",
+  "prompt": "“Let Nas Down” was written after Nas criticized which Cole single?",
+  "options": [
+   "“Who Dat”",
+   "“Work Out”",
+   "“Lights Please”",
+   "“Can’t Get Enough”"
+  ],
+  "answer": 1,
+  "explanation": "Nas answered with “Made Nas Proud.”",
+  "points": 200
+ },
+ {
+  "id": "q34",
+  "category": "SONGS",
+  "difficulty": "DEEP CUT",
+  "prompt": "After his last Loud Tour date opening for Rihanna, Cole shot the “Can’t Get Enough” video in which country?",
+  "options": [
+   "Barbados",
+   "Trinidad and Tobago",
+   "The Bahamas",
+   "Jamaica"
+  ],
+  "answer": 0,
+  "explanation": "Trey Songz stars in the video, and Rihanna makes a cameo.",
+  "points": 200
+ },
+ {
+  "id": "q35",
+  "category": "COLLABS",
+  "difficulty": "WARM UP",
+  "prompt": "Who is featured on “Can’t Get Enough”?",
+  "options": [
+   "Ty Dolla $ign",
+   "Miguel",
+   "Trey Songz",
+   "Jeremih"
+  ],
+  "answer": 2,
+  "explanation": "It was the second single from Cole World.",
+  "points": 100
+ },
+ {
+  "id": "q36",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "“Nobody’s Perfect” marked the return to music of which rap legend?",
+  "options": [
+   "Queen Latifah",
+   "Missy Elliott",
+   "Lil’ Kim",
+   "Lauryn Hill"
+  ],
+  "answer": 1,
+  "explanation": "It was the third and final single from Cole World.",
+  "points": 150
+ },
+ {
+  "id": "q37",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which R&B singer is featured on “Power Trip”?",
+  "options": [
+   "Jeremih",
+   "Ty Dolla $ign",
+   "Trey Songz",
+   "Miguel"
+  ],
+  "answer": 3,
+  "explanation": "It was Cole and Miguel’s second collaboration.",
+  "points": 150
+ },
+ {
+  "id": "q38",
+  "category": "COLLABS",
+  "difficulty": "WARM UP",
+  "prompt": "Which group is featured on “Crooked Smile”?",
+  "options": [
+   "SWV",
+   "En Vogue",
+   "TLC",
+   "Destiny’s Child"
+  ],
+  "answer": 2,
+  "explanation": "The Born Sinner single went platinum.",
+  "points": 100
+ },
+ {
+  "id": "q39",
+  "category": "DISCOGRAPHY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole moved Born Sinner’s release up a week to compete head-on with which album?",
+  "options": [
+   "Kanye West’s Yeezus",
+   "Kendrick Lamar’s good kid, m.A.A.d city",
+   "Drake’s Nothing Was the Same",
+   "Jay-Z’s The Blueprint 3"
+  ],
+  "answer": 0,
+  "explanation": "Born Sinner finished about 30,000 copies behind Yeezus in first-week sales.",
+  "points": 200
+ },
+ {
+  "id": "q40",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which rapper features on Born Sinner’s “Forbidden Fruit”?",
+  "options": [
+   "Wale",
+   "Big K.R.I.T.",
+   "Kendrick Lamar",
+   "Drake"
+  ],
+  "answer": 2,
+  "explanation": "It’s one of several Cole and Kendrick link-ups.",
+  "points": 150
+ },
+ {
+  "id": "q41",
+  "category": "COLLABS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole produced which track on the 2011 album Section.80?",
+  "options": [
+   "“Ab-Soul’s Outro”",
+   "“HiiiPoWeR”",
+   "“A.D.H.D”",
+   "“Rigamortis”"
+  ],
+  "answer": 1,
+  "explanation": "It was an early link-up between the two.",
+  "points": 200
+ },
+ {
+  "id": "q42",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "Who is the featured guest on “In the Morning” from Friday Night Lights?",
+  "options": [
+   "Wale",
+   "Drake",
+   "Omen",
+   "Big Sean"
+  ],
+  "answer": 1,
+  "explanation": "Wale and Omen also appear on the tape, but not on this song.",
+  "points": 150
+ },
+ {
+  "id": "q43",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which collaboration earned J. Cole his first Grammy, for Best Rap Song?",
+  "options": [
+   "“First Person Shooter” with Drake",
+   "“A Lot” with 21 Savage",
+   "“The London” with Young Thug",
+   "“Middle Child”"
+  ],
+  "answer": 1,
+  "explanation": "It won at the 2020 Grammys.",
+  "points": 150
+ },
+ {
+  "id": "q44",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "“The London” is the lead single from which Young Thug album?",
+  "options": [
+   "So Much Fun",
+   "Slime Season 3",
+   "Punk",
+   "Barter 6"
+  ],
+  "answer": 0,
+  "explanation": "Travis Scott also guests, and it peaked at No. 12.",
+  "points": 150
+ },
+ {
+  "id": "q45",
+  "category": "CHARTS",
+  "difficulty": "MEDIUM",
+  "prompt": "On which song did Cole earn his first Hot 100 No. 1?",
+  "options": [
+   "“First Person Shooter”",
+   "“A Lot” with 21 Savage",
+   "“All My Life” with Lil Durk",
+   "“The London” with Young Thug"
+  ],
+  "answer": 0,
+  "explanation": "Drake’s 2023 track debuted at No. 1, while “All My Life” with Lil Durk peaked at No. 2.",
+  "points": 150
+ },
+ {
+  "id": "q46",
+  "category": "COLLABS",
+  "difficulty": "WARM UP",
+  "prompt": "Which Dreamville singer’s “Shea Butter Baby” features Cole?",
+  "options": [
+   "Teyana Taylor",
+   "Ari Lennox",
+   "SZA",
+   "Summer Walker"
+  ],
+  "answer": 1,
+  "explanation": "It appears on Creed II: The Album.",
+  "points": 100
+ },
+ {
+  "id": "q47",
+  "category": "COLLABS",
+  "difficulty": "DEEP CUT",
+  "prompt": "“To Summer, from Cole (Audio Hug)” appears on whose 2023 EP?",
+  "options": [
+   "Summer Walker",
+   "Ari Lennox",
+   "Teyana Taylor",
+   "Jhené Aiko"
+  ],
+  "answer": 0,
+  "explanation": "It’s on her Clear 2: Soft Life EP.",
+  "points": 200
+ },
+ {
+  "id": "q48",
+  "category": "COLLABS",
+  "difficulty": "DEEP CUT",
+  "prompt": "“Pretty Little Fears” is a 2018 6LACK song with Cole from which album?",
+  "options": [
+   "East Atlanta Love Letter",
+   "Since I Have a Lover",
+   "Free 6LACK",
+   "Revenge of the Dreamers III"
+  ],
+  "answer": 0,
+  "explanation": "It has gone 2× platinum.",
+  "points": 200
+ },
+ {
+  "id": "q49",
+  "category": "COLLABS",
+  "difficulty": "DEEP CUT",
+  "prompt": "“Planez” is a Jeremih song featuring Cole from which album?",
+  "options": [
+   "So Much Fun",
+   "Free Lunch",
+   "Late Nights",
+   "Milky Way"
+  ],
+  "answer": 2,
+  "explanation": "It came out in 2015 and has gone 5× platinum.",
+  "points": 200
+ },
+ {
+  "id": "q50",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which Dreamville rapper appears with Cole on “Night Job,” “Tribe” and “Passport Bros”?",
+  "options": [
+   "Cozz",
+   "Bas",
+   "Omen",
+   "Lute"
+  ],
+  "answer": 1,
+  "explanation": "Bas is one of Cole’s most frequent collaborators.",
+  "points": 150
+ },
+ {
+  "id": "q51",
+  "category": "COLLABS",
+  "difficulty": "DEEP CUT",
+  "prompt": "“Off Deez” is a JID song with Cole from which 2018 album?",
+  "options": [
+   "DiCaprio 2",
+   "The Forever Story",
+   "Ghetto Gods",
+   "The Never Story"
+  ],
+  "answer": 0,
+  "explanation": "DiCaprio 2 arrived on November 26, 2018.",
+  "points": 200
+ },
+ {
+  "id": "q52",
+  "category": "DREAMVILLE",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which rapper joins Cole, JID, Bas and EarthGang on “Down Bad”?",
+  "options": [
+   "Young Nudy",
+   "Smino",
+   "Gucci Mane",
+   "Lil Yachty"
+  ],
+  "answer": 0,
+  "explanation": "“Down Bad” was nominated for Best Rap Performance at the 2020 Grammys.",
+  "points": 200
+ },
+ {
+  "id": "q53",
+  "category": "DREAMVILLE",
+  "difficulty": "MEDIUM",
+  "prompt": "Where did Dreamville record its 2019 all-star compilation sessions over ten days in January?",
+  "options": [
+   "Fayetteville",
+   "New York City",
+   "Los Angeles",
+   "Atlanta"
+  ],
+  "answer": 3,
+  "explanation": "More than 300 artists and producers were invited.",
+  "points": 150
+ },
+ {
+  "id": "q54",
+  "category": "DREAMVILLE",
+  "difficulty": "MEDIUM",
+  "prompt": "Which Dreamville compilation was nominated for Best Rap Album at the 2020 Grammys?",
+  "options": [
+   "Revenge of the Dreamers II",
+   "Revenge of the Dreamers III",
+   "Revenge of the Dreamers",
+   "D-Day: A Gangsta Grillz Mixtape"
+  ],
+  "answer": 1,
+  "explanation": "It debuted at No. 1 on the Billboard 200 and went platinum.",
+  "points": 150
+ },
+ {
+  "id": "q55",
+  "category": "SONGS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which song was Cole’s first lead single since 2013 when it arrived in January 2019?",
+  "options": [
+   "“The London”",
+   "“A Lot”",
+   "“Down Bad”",
+   "“Middle Child”"
+  ],
+  "answer": 3,
+  "explanation": "It peaked at No. 4 on the Hot 100.",
+  "points": 150
+ },
+ {
+  "id": "q56",
+  "category": "COLLABS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole’s posse cut on DJ Khaled’s Major Key was reworked as which Spillage Village track?",
+  "options": [
+   "“Off Deez”",
+   "“Tribe”",
+   "“Sacrifices”",
+   "“Can’t Call It”"
+  ],
+  "answer": 3,
+  "explanation": "The original was “Jermaine’s Interlude,” and this version features Cole, EarthGang, Bas and JID.",
+  "points": 200
+ },
+ {
+  "id": "q57",
+  "category": "COLLABS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which rapper co-headlined Cole’s 2021 tour with him?",
+  "options": [
+   "Bas",
+   "Morray",
+   "Lil Baby",
+   "21 Savage"
+  ],
+  "answer": 3,
+  "explanation": "The tour paired the two after their hit collaborations.",
+  "points": 150
+ },
+ {
+  "id": "q58",
+  "category": "COLLABS",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which UK rapper joins Cole and Bas on “H.Y.B.”?",
+  "options": [
+   "Skepta",
+   "Dave",
+   "Stormzy",
+   "Central Cee"
+  ],
+  "answer": 3,
+  "explanation": "It’s from the Might Delete Later mixtape.",
+  "points": 200
+ },
+ {
+  "id": "q59",
+  "category": "THE FALL-OFF",
+  "difficulty": "MEDIUM",
+  "prompt": "Which Nigerian star features with Cole on “Only You” from The Fall-Off?",
+  "options": [
+   "Burna Boy",
+   "Ayra Starr",
+   "Davido",
+   "Wizkid"
+  ],
+  "answer": 0,
+  "explanation": "The two also linked up on Burna Boy’s 2023 track “Thanks.”",
+  "points": 150
+ },
+ {
+  "id": "q60",
+  "category": "THE FALL-OFF",
+  "difficulty": "MEDIUM",
+  "prompt": "Which neo-soul icon appears on “The Villest” from The Fall-Off?",
+  "options": [
+   "Jill Scott",
+   "Jhené Aiko",
+   "Erykah Badu",
+   "Lauryn Hill"
+  ],
+  "answer": 2,
+  "explanation": "The track is credited as Cole with Erykah Badu.",
+  "points": 150
+ },
+ {
+  "id": "q61",
+  "category": "THE FALL-OFF",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which rapper is featured on “Old Dog” from The Fall-Off?",
+  "options": [
+   "Young Nudy",
+   "Cam’ron",
+   "Smino",
+   "Petey Pablo"
+  ],
+  "answer": 3,
+  "explanation": "“Old Dog” charted at No. 64 on the Hot 100.",
+  "points": 200
+ },
+ {
+  "id": "q62",
+  "category": "THE FALL-OFF",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which singer joins Cole and Future on “Bunce Road Blues”?",
+  "options": [
+   "Jhené Aiko",
+   "Tems",
+   "Summer Walker",
+   "Ari Lennox"
+  ],
+  "answer": 1,
+  "explanation": "Future and Cole also teamed up on “Run a Train.”",
+  "points": 200
+ },
+ {
+  "id": "q63",
+  "category": "THE FALL-OFF",
+  "difficulty": "DEEP CUT",
+  "prompt": "Who hosted Cole’s freestyle EP Birthday Blizzard ’26?",
+  "options": [
+   "DJ Khaled",
+   "DJ Clue",
+   "DJ Drama",
+   "DJ Premier"
+  ],
+  "answer": 1,
+  "explanation": "Cole rapped over classic instrumentals on the birthday release.",
+  "points": 200
+ },
+ {
+  "id": "q64",
+  "category": "CHARTS",
+  "difficulty": "MEDIUM",
+  "prompt": "What chart position did every one of Cole’s studio albums reach on the Billboard 200?",
+  "options": [
+   "No. 1",
+   "No. 3",
+   "No. 2",
+   "No. 5"
+  ],
+  "answer": 0,
+  "explanation": "The Fall-Off made it seven for seven.",
+  "points": 150
+ },
+ {
+  "id": "q65",
+  "category": "ORIGIN STORY",
+  "difficulty": "WARM UP",
+  "prompt": "What is J. Cole’s real first name?",
+  "options": [
+   "Jermaine",
+   "Jeremiah",
+   "Jerome",
+   "Jamal"
+  ],
+  "answer": 0,
+  "explanation": "He was born Jermaine Lamarr Cole on January 28, 1985.",
+  "points": 100
+ },
+ {
+  "id": "q66",
+  "category": "ORIGIN STORY",
+  "difficulty": "WARM UP",
+  "prompt": "Which city did J. Cole grow up in?",
+  "options": [
+   "Charlotte, North Carolina",
+   "Atlanta, Georgia",
+   "Raleigh, North Carolina",
+   "Fayetteville, North Carolina"
+  ],
+  "answer": 3,
+  "explanation": "He moved there from Germany at eight months old.",
+  "points": 100
+ },
+ {
+  "id": "q67",
+  "category": "ORIGIN STORY",
+  "difficulty": "MEDIUM",
+  "prompt": "J. Cole was born on a US military base in which country?",
+  "options": [
+   "Italy",
+   "Germany",
+   "South Korea",
+   "Japan"
+  ],
+  "answer": 1,
+  "explanation": "He was born in Frankfurt, then raised in North Carolina.",
+  "points": 150
+ },
+ {
+  "id": "q68",
+  "category": "CAREER",
+  "difficulty": "WARM UP",
+  "prompt": "Which label, founded by Jay-Z, did Cole sign to in 2009?",
+  "options": [
+   "Def Jam",
+   "Young Money",
+   "Top Dawg Entertainment",
+   "Roc Nation"
+  ],
+  "answer": 3,
+  "explanation": "Roc Nation released The Warm Up and Friday Night Lights.",
+  "points": 100
+ },
+ {
+  "id": "q69",
+  "category": "ORIGIN STORY",
+  "difficulty": "MEDIUM",
+  "prompt": "Which New York university did Cole attend on scholarship?",
+  "options": [
+   "Columbia University",
+   "NYU",
+   "St. John’s University",
+   "Fordham University"
+  ],
+  "answer": 2,
+  "explanation": "He graduated magna cum laude in 2007.",
+  "points": 150
+ },
+ {
+  "id": "q70",
+  "category": "ORIGIN STORY",
+  "difficulty": "MEDIUM",
+  "prompt": "What did Cole first major in at St. John’s before switching to communications?",
+  "options": [
+   "Business administration",
+   "Journalism",
+   "Computer science",
+   "Music production"
+  ],
+  "answer": 2,
+  "explanation": "He switched after seeing how lonely a computer science professor’s life looked.",
+  "points": 150
+ },
+ {
+  "id": "q71",
+  "category": "ORIGIN STORY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Why did St. John’s hold back Cole’s diploma until 2015?",
+  "options": [
+   "He missed a required class",
+   "His thesis was never filed",
+   "He owed money for a library book",
+   "He had an unpaid parking ticket"
+  ],
+  "answer": 2,
+  "explanation": "He finally received it at a 2015 homecoming concert.",
+  "points": 200
+ },
+ {
+  "id": "q72",
+  "category": "ORIGIN STORY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole waited over three hours at Roc the Mic Studio to play Jay-Z beats during sessions for which album?",
+  "options": [
+   "Kingdom Come",
+   "The Blueprint 3",
+   "The Black Album",
+   "American Gangster"
+  ],
+  "answer": 3,
+  "explanation": "Jay-Z dismissed him, and Cole reused those beats on The Come Up.",
+  "points": 200
+ },
+ {
+  "id": "q73",
+  "category": "ORIGIN STORY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Under what name did Cole begin producing early on?",
+  "options": [
+   "Therapist",
+   "Hollywood Hov",
+   "Kill Edward",
+   "The Architect"
+  ],
+  "answer": 0,
+  "explanation": "He used the name Therapist for his early production work.",
+  "points": 200
+ },
+ {
+  "id": "q74",
+  "category": "ORIGIN STORY",
+  "difficulty": "DEEP CUT",
+  "prompt": "What gift from his mother in 2000 pushed Cole toward producing?",
+  "options": [
+   "A saxophone",
+   "A drum kit",
+   "An ASR-X sampler",
+   "A pair of turntables"
+  ],
+  "answer": 2,
+  "explanation": "He had started rapping at age twelve.",
+  "points": 200
+ },
+ {
+  "id": "q75",
+  "category": "ORIGIN STORY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which instrument did Cole play as first chair in his high school orchestra?",
+  "options": [
+   "Trumpet",
+   "Violin",
+   "Cello",
+   "Clarinet"
+  ],
+  "answer": 1,
+  "explanation": "He played first-chair violin for the Terry Sanford Orchestra until 2003.",
+  "points": 200
+ },
+ {
+  "id": "q76",
+  "category": "ORIGIN STORY",
+  "difficulty": "DEEP CUT",
+  "prompt": "In which 2006 documentary can Cole be spotted in the crowd?",
+  "options": [
+   "Dave Chappelle’s Block Party",
+   "Rhyme & Reason",
+   "Style Wars",
+   "Hip-Hop: Beyond Beats and Rhymes"
+  ],
+  "answer": 0,
+  "explanation": "He’s in the crowd years before his debut album.",
+  "points": 200
+ },
+ {
+  "id": "q77",
+  "category": "ORIGIN STORY",
+  "difficulty": "DEEP CUT",
+  "prompt": "Before going solo, Cole rapped and produced with which Fayetteville group?",
+  "options": [
+   "Bomm Sheltuh",
+   "Revenge Squad",
+   "The Ville Mentality",
+   "Spillage Village"
+  ],
+  "answer": 0,
+  "explanation": "Bomm Sheltuh was a local hip-hop duo in his hometown.",
+  "points": 200
+ },
+ {
+  "id": "q78",
+  "category": "DREAMVILLE",
+  "difficulty": "MEDIUM",
+  "prompt": "Who co-founded Dreamville Records with Cole in 2007?",
+  "options": [
+   "Irv Gotti",
+   "Kevin Liles",
+   "Ibrahim Hamad",
+   "Steve Rifkind"
+  ],
+  "answer": 2,
+  "explanation": "Hamad is still the label’s president.",
+  "points": 150
+ },
+ {
+  "id": "q79",
+  "category": "DREAMVILLE",
+  "difficulty": "DEEP CUT",
+  "prompt": "Which of these artists was one of Dreamville’s original three signees?",
+  "options": [
+   "Omen",
+   "JID",
+   "EarthGang",
+   "Ari Lennox"
+  ],
+  "answer": 0,
+  "explanation": "The first roster was Cole, Omen and Bas.",
+  "points": 200
+ },
+ {
+  "id": "q80",
+  "category": "DREAMVILLE",
+  "difficulty": "MEDIUM",
+  "prompt": "Which of these artists is NOT signed to Dreamville?",
+  "options": [
+   "Cozz",
+   "EarthGang",
+   "6LACK",
+   "Lute"
+  ],
+  "answer": 2,
+  "explanation": "6LACK isn’t on the Dreamville roster, though he’s collaborated with Cole often.",
+  "points": 150
+ },
+ {
+  "id": "q81",
+  "category": "DREAMVILLE",
+  "difficulty": "MEDIUM",
+  "prompt": "In which city is the Dreamville Festival held?",
+  "options": [
+   "Atlanta, Georgia",
+   "Charlotte, North Carolina",
+   "Raleigh, North Carolina",
+   "Fayetteville, North Carolina"
+  ],
+  "answer": 2,
+  "explanation": "Dorothea Dix Park hosted the 2019 debut after Hurricane Florence forced a postponement.",
+  "points": 150
+ },
+ {
+  "id": "q82",
+  "category": "CAREER",
+  "difficulty": "MEDIUM",
+  "prompt": "What did Cole do with his childhood home in Fayetteville?",
+  "options": [
+   "Made it a rent-free home for single mothers",
+   "Turned it into a museum",
+   "Converted it into a recording studio",
+   "Sold it to a fan"
+  ],
+  "answer": 0,
+  "explanation": "He bought it in 2014 through the Dreamville Foundation.",
+  "points": 150
+ },
+ {
+  "id": "q83",
+  "category": "HOOPS",
+  "difficulty": "MEDIUM",
+  "prompt": "J. Cole is a minority owner of which NBA team?",
+  "options": [
+   "Brooklyn Nets",
+   "Atlanta Hawks",
+   "Charlotte Hornets",
+   "Washington Wizards"
+  ],
+  "answer": 2,
+  "explanation": "He joined the group that bought the team from Michael Jordan.",
+  "points": 150
+ },
+ {
+  "id": "q84",
+  "category": "HOOPS",
+  "difficulty": "MEDIUM",
+  "prompt": "Cole played pro basketball in 2021 for a team from which country in the Basketball Africa League?",
+  "options": [
+   "Nigeria",
+   "Senegal",
+   "Egypt",
+   "Rwanda"
+  ],
+  "answer": 3,
+  "explanation": "He signed with the Patriots BBC and played three games.",
+  "points": 150
+ },
+ {
+  "id": "q85",
+  "category": "HOOPS",
+  "difficulty": "DEEP CUT",
+  "prompt": "In 2022 Cole signed with which Canadian pro basketball team?",
+  "options": [
+   "Niagara River Lions",
+   "Edmonton Stingers",
+   "Scarborough Shooting Stars",
+   "Hamilton Honey Badgers"
+  ],
+  "answer": 2,
+  "explanation": "He averaged 2.4 points in four games before leaving for his tour.",
+  "points": 200
+ },
+ {
+  "id": "q86",
+  "category": "HOOPS",
+  "difficulty": "MEDIUM",
+  "prompt": "In April 2026 Cole signed with the Nanjing Monkey Kings of which league?",
+  "options": [
+   "Chinese Basketball Association",
+   "Philippine Basketball Association",
+   "B.League",
+   "Korean Basketball League"
+  ],
+  "answer": 0,
+  "explanation": "Work-visa delays limited him to one game.",
+  "points": 150
+ },
+ {
+  "id": "q87",
+  "category": "HOOPS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which video game made Cole the cover athlete of its Dreamer Edition?",
+  "options": [
+   "FIFA 23",
+   "NBA 2K23",
+   "Madden NFL 23",
+   "NBA 2K22"
+  ],
+  "answer": 1,
+  "explanation": "He also appears in the game’s MyCareer mode.",
+  "points": 150
+ },
+ {
+  "id": "q88",
+  "category": "CAREER",
+  "difficulty": "WARM UP",
+  "prompt": "Which brand released Cole’s signature shoe, the RS-Dreamer?",
+  "options": [
+   "Adidas",
+   "Nike",
+   "Jordan Brand",
+   "Puma"
+  ],
+  "answer": 3,
+  "explanation": "The shoe launched on July 31, 2020.",
+  "points": 100
+ },
+ {
+  "id": "q89",
+  "category": "CAREER",
+  "difficulty": "DEEP CUT",
+  "prompt": "2014 Forest Hills Drive won Album of the Year at which 2015 awards show?",
+  "options": [
+   "Grammy Awards",
+   "BET Hip Hop Awards",
+   "Soul Train Music Awards",
+   "MTV Video Music Awards"
+  ],
+  "answer": 1,
+  "explanation": "It also won Top Rap Album at the Billboard Music Awards.",
+  "points": 200
+ },
+ {
+  "id": "q90",
+  "category": "CAREER",
+  "difficulty": "DEEP CUT",
+  "prompt": "Cole released “Be Free” in August 2014 in response to events in which city?",
+  "options": [
+   "Charlotte, North Carolina",
+   "Baltimore, Maryland",
+   "Cleveland, Ohio",
+   "Ferguson, Missouri"
+  ],
+  "answer": 3,
+  "explanation": "He visited Ferguson days later and performed the song on Letterman that December.",
+  "points": 200
+ },
+ {
+  "id": "q91",
+  "category": "SONGS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which standalone June 2020 single addressed police brutality and race relations?",
+  "options": [
+   "“Interlude”",
+   "“The Climb Back”",
+   "“Snow on tha Bluff”",
+   "“Lion King on Ice”"
+  ],
+  "answer": 2,
+  "explanation": "It was released on June 16, 2020.",
+  "points": 150
+ },
+ {
+  "id": "q92",
+  "category": "CHARTS",
+  "difficulty": "MEDIUM",
+  "prompt": "Which band’s 1964 record did KOD’s six simultaneous Hot 100 top-20 hits tie?",
+  "options": [
+   "The Beach Boys",
+   "The Rolling Stones",
+   "The Supremes",
+   "The Beatles"
+  ],
+  "answer": 3,
+  "explanation": "Post Malone later broke the record.",
+  "points": 150
+ }
 ]
